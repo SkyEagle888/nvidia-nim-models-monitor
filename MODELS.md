@@ -1,8 +1,8 @@
 # 📋 NVIDIA Integrated Models List
 
-*Last updated: 2026-12-02 01:22:48 GMT+8*
+*Last updated: 2026-12-03 06:42:32 GMT+8*
 
-Total Models: **30**
+Total Models: **31**
 
 ### 🏢 BIGCODE
 - `bigcode/starcoder2-15b`
@@ -52,6 +52,9 @@ Total Models: **30**
 
 ### 🏢 STEPFUN-AI
 - `stepfun-ai/step-5-preview`
+
+### 🏢 THINKINGMACHINES
+- `thinkingmachines/inkling-2-small`
 
 ### 🏢 Z-AI
 - `z-ai/glm-5.3-flash`

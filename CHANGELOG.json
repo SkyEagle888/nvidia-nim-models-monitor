@@ -795,6 +795,14 @@
         "meta/muse-glimmer-30b"
       ],
       "total_models": 30
+    },
+    {
+      "timestamp": "2026-12-02T22:42:32.881848Z",
+      "added": [
+        "thinkingmachines/inkling-2-small"
+      ],
+      "removed": [],
+      "total_models": 31
     }
   ]
 }
