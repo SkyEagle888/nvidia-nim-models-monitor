@@ -25,6 +25,7 @@
   "nvidia/nv-embedqa-mistral-7b-v2",
   "nvidia/nvclip",
   "nvidia/riva-translate-4b-instruct-v2",
+  "perplexity-ai/pplx-decider-v1.3",
   "poolside/laguna-xs-2.1",
   "snowflake/arctic-embed-l",
   "stepfun-ai/step-5-preview",

@@ -803,6 +803,14 @@
       ],
       "removed": [],
       "total_models": 31
+    },
+    {
+      "timestamp": "2026-12-06T08:51:30.035152Z",
+      "added": [
+        "perplexity-ai/pplx-decider-v1.3"
+      ],
+      "removed": [],
+      "total_models": 32
     }
   ]
 }

@@ -1,8 +1,8 @@
 # 📋 NVIDIA Integrated Models List
 
-*Last updated: 2026-12-05 17:02:29 GMT+8*
+*Last updated: 2026-12-06 16:51:30 GMT+8*
 
-Total Models: **31**
+Total Models: **32**
 
 ### 🏢 BIGCODE
 - `bigcode/starcoder2-15b`
@@ -43,6 +43,9 @@ Total Models: **31**
 - `nvidia/nv-embedqa-mistral-7b-v2`
 - `nvidia/nvclip`
 - `nvidia/riva-translate-4b-instruct-v2`
+
+### 🏢 PERPLEXITY-AI
+- `perplexity-ai/pplx-decider-v1.3`
 
 ### 🏢 POOLSIDE
 - `poolside/laguna-xs-2.1`
