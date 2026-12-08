@@ -1,6 +1,6 @@
 # 📋 NVIDIA Integrated Models List
 
-*Last updated: 2026-12-07 17:49:45 GMT+8*
+*Last updated: 2026-12-08 19:51:35 GMT+8*
 
 Total Models: **32**
 
