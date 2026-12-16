@@ -819,6 +819,17 @@
       ],
       "removed": [],
       "total_models": 33
+    },
+    {
+      "timestamp": "2026-12-15T20:18:57.420036Z",
+      "added": [
+        "nvidia/nemotron-3.5-decision-8b",
+        "qwen/qwen4-35b-a3b"
+      ],
+      "removed": [
+        "mistralai/mistral-large-4-1t-a52b"
+      ],
+      "total_models": 34
     }
   ]
 }
