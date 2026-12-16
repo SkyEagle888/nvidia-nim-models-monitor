@@ -830,6 +830,14 @@
         "mistralai/mistral-large-4-1t-a52b"
       ],
       "total_models": 34
+    },
+    {
+      "timestamp": "2026-12-16T12:22:47.245443Z",
+      "added": [],
+      "removed": [
+        "nvidia/nemotron-3.5-content-safety"
+      ],
+      "total_models": 33
     }
   ]
 }
