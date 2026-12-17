@@ -1,8 +1,8 @@
 # 📋 NVIDIA Integrated Models List
 
-*Last updated: 2026-12-16 04:18:57 GMT+8*
+*Last updated: 2026-12-16 20:22:47 GMT+8*
 
-Total Models: **34**
+Total Models: **33**
 
 ### 🏢 BIGCODE
 - `bigcode/starcoder2-15b`
@@ -32,7 +32,6 @@ Total Models: **34**
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`
 - `nvidia/nemotron-3-ultra-550b-a55b`
 - `nvidia/nemotron-3.5-bolt-e4b`
-- `nvidia/nemotron-3.5-content-safety`
 - `nvidia/nemotron-3.5-decision-8b`
 - `nvidia/nemotron-3.5-embed-1b`
 - `nvidia/nemotron-3.5-embed-8b`
